@@ -42,14 +42,4 @@ NEXT_PUBLIC_CESDK_API_KEY=
 OPENAI_API_KEY=
 ```
 
-Run the development server:
 
-```bash
-npm run dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) in your browser.
-
-## Important
-
-Never commit `.env.local` or API keys. The OpenAI key is used only from the server-side image generation route.
